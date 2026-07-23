@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Walkies Club | Colorado Springs Dog Walking</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F8F5F0;
+    color: #333;
+}
+
+
+header {
+    background: #2E7D32;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+
+header h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+
+header p {
+    font-size: 20px;
+}
+
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    background: #F4B400;
+    color: #333;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+
+.cards {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap:20px;
+
+}
+
+
+.card {
+
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+
+input, select, textarea {
+
+    width:90%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+
+}
+
+
+textarea {
+
+    resize:vertical;
+
+}
+
+
+footer {
+
+    background:#2E7D32;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+
+#message {
+
+    color:#2E7D32;
+    font-weight:bold;
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+<h1>🐾 Walkies Club</h1>
+
+<p>Happy Dogs. Happy Walks.</p>
+
+<p>Serving Colorado Springs, Colorado</p>
+
+
+<a href="#booking" class="button">
+Book a Walk
+</a>
+
+
+</header>
+
+
+
+
+<section>
+
+<h2>About Walkies Club</h2>
+
+<p>
+Walkies Club provides safe, friendly, and reliable dog walking
+services for Colorado Springs pet owners. We make sure every dog
+gets exercise, attention, and a fun adventure.
+</p>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<h2>🐕 Our Services</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>🚶 Solo Walks</h3>
+
+<p>
+One-on-one walks designed around your dog's needs.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🐶 Group Walks</h3>
+
+<p>
+Safe social walks with other friendly dogs.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>📸 Updates</h3>
+
+<p>
+Photos and updates after every walk.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section>
+
+
+<h2>💰 Our Prices</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h3>🐾 30 Minute Walk</h3>
+
+<h2>$15</h2>
+
+<p>
+Perfect for daily exercise and bathroom breaks.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🌲 60 Minute Adventure</h3>
+
+<h2>$25</h2>
+
+<p>
+Great for energetic dogs that love exploring.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🐕 Puppy Walk</h3>
+
+<h2>$20</h2>
+
+<p>
+Extra attention for young dogs learning routines.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>⭐ Weekend Walk</h3>
+
+<h2>$30</h2>
+
+<p>
+Special weekend availability.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="booking">
+
+
+<h2>🐾 Book Your Dog Walk</h2>
+
+
+
+<div class="card">
+
+
+
+<form id="bookingForm" action="https://formspree.io/f/meeylvle" method="POST">
+
+
+
+<label>
+Owner Name:
+</label>
+
+<br>
+
+<input type="text" id="owner" name="Owner Name" required>
+
+
+<br><br>
+
+
+
+
+<label>
+Dog Name:
+</label>
+
+<br>
+
+<input type="text" id="dog" name="Dog Name" required>
+
+
+<br><br>
+
+
+
+
+<label>
+Dog Breed:
+</label>
+
+<br>
+
+<input type="text" id="breed" name="Dog Breed" required>
+
+
+<br><br>
+
+
+
+
+
+<label>
+Dog Description / Behavior Notes:
+</label>
+
+<br>
+
+
+<textarea id="description" name="Dog Notes" rows="5"></textarea>
+
+
+
+<br><br>
+
+
+<label>
+Does your dog have any behavior concerns?
+</label>
+
+<br>
+
+<textarea
+name="Safety Notes"
+placeholder="Example: nervous around other dogs, pulls on leash, protective, friendly with people">
+</textarea>
+
+<br><br>
+
+
+<label>
+Email:
+</label>
+
+<br>
+
+<input type="email" id="email" name="Customer Email" required>
+
+
+
+<br><br>
+
+
+
+
+
+<label>
+Choose Walk Package:
+</label>
+
+<br>
+
+
+<select id="price" name="Walk Package">
+
+
+<option>
+30 Minute Walk - $15
+</option>
+
+
+<option>
+60 Minute Adventure - $25
+</option>
+
+
+<option>
+Puppy Walk - $20
+</option>
+
+
+<option>
+Weekend Walk - $30
+</option>
+
+
+</select>
+
+
+
+<br><br>
+
+
+
+
+
+<label>
+Date:
+</label>
+
+<br>
+
+
+<input type="date" id="date" name="Walk Date" required>
+
+
+
+<br><br>
+
+
+
+
+
+<label>
+Time:
+</label>
+
+<br>
+
+
+<input type="time" id="time" name="Walk Time" required>
+
+
+
+<br><br>
+
+
+
+
+
+<button class="button" type="submit">
+
+Confirm Booking
+
+</button>
+
+
+
+</form>
+
+
+
+<p id="message"></p>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section>
+
+
+<h2>Why Choose Walkies Club?</h2>
+
+
+<ul>
+
+<li>✔ Friendly and Reliable</li>
+
+<li>✔ Safe Dog Handling</li>
+
+<li>✔ Personalized Walks</li>
+
+<li>✔ Colorado Springs Local Service</li>
+
+<li>✔ Photo Updates</li>
+
+</ul>
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<h3>🐾 Walkies Club</h3>
+
+
+<p>
+Dog walking in Colorado Springs, CO
+</p>
+
+
+<p>
+Happy Dogs. Happy Walks.
+</p>
+
+
+<p>
+hello@walkiesclub.com
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<script>
+
+
+document
+.getElementById("bookingForm")
+.addEventListener("submit", function(event){
+
+
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit", function(){
+
+    document.getElementById("message").innerHTML =
+    "✅ Thank you for booking with Walkies Club! Your request has been sent.";
+
+});
+
+</script>
+
+
+
+
+let booking = {
+
+
+owner:
+document.getElementById("owner").value,
+
+
+dog:
+document.getElementById("dog").value,
+
+
+breed:
+document.getElementById("breed").value,
+
+
+description:
+document.getElementById("description").value,
+
+
+email:
+document.getElementById("email").value,
+
+
+price:
+document.getElementById("price").value,
+
+
+date:
+document.getElementById("date").value,
+
+
+time:
+document.getElementById("time").value
+
+
+
+};
+
+
+
+
+localStorage.setItem(
+"walkiesBooking",
+JSON.stringify(booking)
+);
+
+
+
+
+
+document.getElementById("message").innerHTML =
+
+"✅ Thank you for using walkies club Your booking request for "
++ booking.dog
++ " has been received!";
+
+
+
+<<input type="hidden" name="_subject" value="New Walkies Club Booking Request">
+
+</form>
+
+
+
+
+});
+
+
+
+</script>
+
+
+
+
+</body>
+
+</html>
